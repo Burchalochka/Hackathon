@@ -1,0 +1,68 @@
+================================================================================
+KEY FINDINGS SUMMARY
+================================================================================
+
+OVERVIEW
+--------------------------------------------------------------------------------
+Total Subscribers: 10,220
+Churned Users: 7,813 (76.45%)
+Retained Users: 2,407 (23.55%)
+
+TOP 5 BEHAVIORAL DIFFERENCES
+--------------------------------------------------------------------------------
+1. Error Rate
+   Churned: 0.290 | Retained: 0.100
+   Difference: -65.4% | Effect Size: 1.119
+
+2. Early Messages
+   Churned: 11.166 | Retained: 25.389
+   Difference: 127.4% | Effect Size: 1.045
+
+3. Total Messages
+   Churned: 11.168 | Retained: 25.389
+   Difference: 127.3% | Effect Size: 1.045
+
+4. Messages Per Day
+   Churned: 11.168 | Retained: 25.387
+   Difference: 127.3% | Effect Size: 1.045
+
+5. Advanced Model Used
+   Churned: 0.179 | Retained: 0.607
+   Difference: 239.7% | Effect Size: 0.975
+
+CRITICAL MOMENTS IN USER JOURNEY
+--------------------------------------------------------------------------------
+1. ONBOARDING (First Session)
+   - Completion rates show minimal difference between segments
+   - However, quiz answers and engagement quality matter more
+
+2. FIRST 7 DAYS (Activation Period)
+   - Most critical window for retention
+   - Retained users 2x more active in first week
+   - Early message count is strong predictor
+
+3. ERROR ENCOUNTERS
+   - Churned users experience 3x higher error rates
+   - Quality issues drive immediate dissatisfaction
+   - Each error significantly impacts retention probability
+
+4. FEATURE DISCOVERY
+   - Advanced feature adoption correlates with retention
+   - History usage indicates sustained engagement
+   - Feature explorers have much lower churn
+
+CHURN RISK FACTORS (Model-Based)
+--------------------------------------------------------------------------------
+1. High error rate (>20%)
+2. Low total messages (<10)
+3. No advanced feature usage
+4. Negative feedback balance
+5. Low early engagement (<5 messages in first week)
+
+PROTECTIVE FACTORS
+--------------------------------------------------------------------------------
+1. Consistent daily usage
+2. Advanced feature exploration
+3. Low error experience (<10%)
+4. High early engagement (>20 messages in first week)
+5. Positive feedback interactions

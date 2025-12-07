@@ -1,0 +1,6 @@
+Segment,Characteristics,Size_Estimate,Churn_Risk,Recommended_Actions
+Champions,"High engagement (>20 messages/day), low errors (<5%), advanced feature users",353 users,Very Low,"Upsell premium features, request testimonials, referral program, beta testing"
+At-Risk Power Users,"Previously high engagement but recent decline, some errors",Monitor through analytics,Medium-High,"Proactive outreach, exclusive perks, priority support, ""we miss you"" campaigns"
+Struggling Users,"Low engagement (<5 messages/day), high errors (>20%)",85 users,Very High,"Tutorial content, simpler UX, customer success check-ins, consider refunds to preserve reputation"
+Trial Optimizers,"In trial, moderate engagement, exploring features",8892 users,Medium,"Highlight value, success stories, limited-time conversion offers"
+Dormant/Inactive,No activity in 14+ days,11745 users,High,"Win-back campaigns, new feature announcements, re-engagement discounts"

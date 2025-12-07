@@ -1,0 +1,62 @@
+================================================================================
+DATA SUMMARY REPORT
+================================================================================
+
+Dataset Shape: (682741, 9)
+Total Rows: 682,741
+Total Columns: 9
+Unique Users: 11,747
+
+Event Type Counts:
+event_type
+send_message_tap                        172027
+answer_received                         108097
+answer_error                             55320
+chat_screen_view                         41447
+main_screen_view                         40088
+open_chat_tap                            40086
+quiz_question_onboarding_screen_view     35232
+quiz_question_continue_tap               33546
+answer_like_tap                          29279
+answer_dislike_tap                       23537
+subscription_screen_view                 11744
+three_onboarding_screen_view             11744
+three_onboarding_continue_tap            11744
+two_onboarding_screen_view               11744
+one_onboarding_continue_tap              11744
+one_onboarding_screen_view               11744
+two_onboarding_continue_tap              11744
+sale_confirmation_success                 8893
+advanced_model_tap                        3296
+history_tap                               2751
+history_screen_view                       2750
+quiz_question_onboarding_skip_tap         1687
+history_chat_tap                          1363
+history_close_tap                         1132
+unknown_event                                1
+
+User Churn Status:
+is_churned
+1.0    7813
+0.0    2407
+
+Events per User Statistics:
+count    11747.000000
+mean        58.120456
+std         40.722697
+min          1.000000
+25%         25.000000
+50%         54.000000
+75%         77.000000
+max        440.000000
+
+Missing Values:
+          Column  Missing_Count  Missing_Percentage
+event_properties         224016           32.811271
+      is_churned          92651           13.570446
+   event_counter              6            0.000879
+    install_date              1            0.000146
+      event_type              1            0.000146
+    install_time              1            0.000146
+      event_time              1            0.000146
+      event_date              1            0.000146

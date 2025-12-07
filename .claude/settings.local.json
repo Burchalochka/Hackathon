@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python analysis.py:*)",
+      "Bash(python phase2_features.py:*)",
+      "Bash(python phase3_eda.py:*)",
+      "Bash(python phase4_5_modeling.py:*)",
+      "Bash(python:*)",
+      "Bash(xcopy:*)",
+      "Bash(copy /Y outputseda_plots_corrected* outputseda_plots )",
+      "Bash(copy /Y outputseda_plots_corrected* hackathon_deliverables5_visualizationseda_plots)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

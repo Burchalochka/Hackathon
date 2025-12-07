@@ -1,0 +1,5 @@
+Scenario,Churned_Users,Retained_Users,Churn_Rate_%,Users_Saved
+Baseline,7813,2407,76.4481409001957,0
+Conservative (10%),7032,3188,68.80626223091977,781
+Moderate (20%),6251,3969,61.16438356164383,1562
+Optimistic (35%),5079,5141,49.696673189823876,2734

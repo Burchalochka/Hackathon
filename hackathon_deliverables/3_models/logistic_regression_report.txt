@@ -1,0 +1,42 @@
+LOGISTIC REGRESSION - CLASSIFICATION REPORT
+============================================================
+
+Accuracy: 0.9720
+Precision: 0.9934
+Recall: 0.9697
+F1-Score: 0.9814
+ROC-AUC: 0.9967
+
+Detailed Classification Report:
+              precision    recall  f1-score   support
+
+    Retained       0.91      0.98      0.94       722
+     Churned       0.99      0.97      0.98      2344
+
+    accuracy                           0.97      3066
+   macro avg       0.95      0.97      0.96      3066
+weighted avg       0.97      0.97      0.97      3066
+
+
+Top 20 Feature Importances (by coefficient):
+                      Feature  Coefficient  Abs_Coefficient
+                  error_count     4.198288         4.198288
+                   error_rate     1.942519         1.942519
+              total_responses    -1.829658         1.829658
+               total_dislikes    -1.549902         1.549902
+                  total_likes    -1.358090         1.358090
+                  error_prone     1.197396         1.197396
+          quality_interaction    -1.032027         1.032027
+   messages_to_sessions_ratio    -0.950411         0.950411
+         messages_per_session    -0.950411         0.950411
+            sessions_per_week     0.935216         0.935216
+               early_sessions     0.935192         0.935192
+               total_sessions     0.935147         0.935147
+early_to_total_messages_ratio     0.694208         0.694208
+               early_messages    -0.662340         0.662340
+               total_messages    -0.662340         0.662340
+             messages_per_day    -0.662273         0.662273
+           history_open_count    -0.606760         0.606760
+             activation_score    -0.597303         0.597303
+              trial_converter    -0.597303         0.597303
+               immediate_user    -0.597303         0.597303

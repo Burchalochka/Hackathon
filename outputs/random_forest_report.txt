@@ -1,0 +1,42 @@
+RANDOM FOREST - CLASSIFICATION REPORT
+============================================================
+
+Accuracy: 0.9723
+Precision: 0.9900
+Recall: 0.9735
+F1-Score: 0.9817
+ROC-AUC: 0.9969
+
+Detailed Classification Report:
+              precision    recall  f1-score   support
+
+    Retained       0.92      0.97      0.94       722
+     Churned       0.99      0.97      0.98      2344
+
+    accuracy                           0.97      3066
+   macro avg       0.95      0.97      0.96      3066
+weighted avg       0.97      0.97      0.97      3066
+
+
+Top 20 Feature Importances:
+                   Feature  Importance
+                error_rate    0.228067
+               total_likes    0.109341
+           total_responses    0.105240
+       quality_interaction    0.070880
+      messages_per_session    0.066770
+               error_count    0.065725
+messages_to_sessions_ratio    0.059828
+               error_prone    0.028504
+            immediate_user    0.024615
+              total_events    0.020806
+        net_feedback_score    0.020189
+            total_sessions    0.017822
+            feedback_given    0.017583
+            total_messages    0.015229
+ feature_exploration_score    0.014595
+  subscription_speed_score    0.013052
+            total_dislikes    0.012215
+          engagement_score    0.011890
+            feedback_giver    0.010501
+            early_sessions    0.009314

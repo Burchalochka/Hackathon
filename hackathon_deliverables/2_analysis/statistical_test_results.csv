@@ -1,0 +1,17 @@
+Metric,Test,Statistic,P_Value,Significant_at_0.05
+total_messages,Mann-Whitney U,4169852.0,0.0,Yes
+messages_per_day,Mann-Whitney U,4170353.5,0.0,Yes
+advanced_model_used,Mann-Whitney U,5378338.0,0.0,Yes
+history_opened,Mann-Whitney U,6453095.0,0.0,Yes
+early_messages,Mann-Whitney U,4168927.5,0.0,Yes
+net_feedback_score,Mann-Whitney U,5075939.0,4.301490638517638e-271,Yes
+error_rate,Mann-Whitney U,12910794.5,2.4638906990062065e-173,Yes
+sessions_per_week,Mann-Whitney U,5969509.0,2.9143294666757647e-167,Yes
+error_count,Mann-Whitney U,11451014.5,1.7684764365933767e-60,Yes
+onboarding_completion_rate,Mann-Whitney U,9161190.5,0.001443154860763241,Yes
+days_active,Mann-Whitney U,9399039.0,0.0716365120032582,No
+paywall_views,Mann-Whitney U,9405648.5,0.3781211808114847,No
+early_engagement_rate,Mann-Whitney U,9401742.0,0.57902079403227,No
+early_days_active,Mann-Whitney U,9401742.0,0.57902079403227,No
+time_to_complete_onboarding_minutes,Mann-Whitney U,9355370.5,0.7371000343690903,No
+time_to_subscription_days,Mann-Whitney U,6304789.0,0.7981840204492234,No
